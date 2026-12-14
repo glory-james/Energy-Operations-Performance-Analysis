@@ -9,6 +9,8 @@ The objective is to transform operational data into meaningful insights that sup
 
 ### Table of Content
 
+[Dashboard Overview](#dashboard-overview)
+
 [Tools and Technologies](#tools-and-technologies)
 
 [Key Analytical Areas](#key-analytical-areas)
