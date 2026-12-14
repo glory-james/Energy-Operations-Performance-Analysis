@@ -21,6 +21,9 @@ The objective is to transform operational data into meaningful insights that sup
 
 [Conclusion](#conclusion)
 
+<img width="723" height="409" alt="Pers 1" src="https://github.com/user-attachments/assets/780b44b9-9ea4-4435-b814-4ae24e5c6a11" />
+
+
 ### **Dashboard Overview**
 
 The report consists of four major analytical sections:
@@ -34,7 +37,7 @@ Provides a high-level overview of energy operations through key performance indi
 
    -How is the business performing across its key operational indicators?
 
-3. **Site Performance Analysis**:
+2. **Site Performance Analysis**:
 Examines energy production and operational performance across different sites, helping identify performance variations and areas requiring attention. **Business questions answered:**
 
     -Which sites generate the highest and lowest energy output?
@@ -47,7 +50,7 @@ Examines energy production and operational performance across different sites, h
 
     -Are there differences in performance across installed site capacities?
    
-5. **Fault and Maintenance Analysis**:
+3. **Fault and Maintenance Analysis**:
 Evaluates fault occurrences, downtime, fault categories, and maintenance activities to provide insights into operational reliability. **Business questions answered**:
 
     -Which fault types occur most frequently?
@@ -62,7 +65,7 @@ Evaluates fault occurrences, downtime, fault categories, and maintenance activit
 
     -What patterns can be identified in maintenance activities?
    
-7. **Revenue and Financial Performance**:
+4. **Revenue and Financial Performance**:
 Explores revenue performance and financial indicators associated with energy operations. **Business questions answered:**
 
     -How much revenue is generated from energy production?
